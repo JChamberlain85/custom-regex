@@ -191,26 +191,28 @@ if __name__ == "__main__":
         temp = input()
         vals.append(temp)
 
+    print(num)
+
     for i in range(num):
         if intCheck(vals[i]):
-            print(f'{i}: Integer')
+            print(f'{i+1}: Integer')
         elif decCheck(vals[i]):
-            print(f'{i}: Decimal')
+            print(f'{i+1}: Decimal')
         elif sciCheck(vals[i]):
-            print(f'{i}: Scientific')
+            print(f'{i+1}: Scientific')
         elif hexCheck(vals[i]):
-            print(f'{i}: Hexadecimal')
+            print(f'{i+1}: Hexadecimal')
         elif charCheck(vals[i]):
-            print(f'{i}: Character')
+            print(f'{i+1}: Character')
         elif keyCheck(vals[i]):
-            print(f'{i}: Keyword')
+            print(f'{i+1}: Keyword')
         elif strCheck(vals[i]):
-            print(f'{i}: String')
+            print(f'{i+1}: String')
         elif airCheck(vals[i]):
-            print(f'{i}: Aircraft')
+            print(f'{i+1}: Aircraft')
         elif idCheck(vals[i]):
-            print(f'{i}: Identifier')
+            print(f'{i+1}: Identifier')
         elif phoneCheck(vals[i]):
-            print(f'{i}: Phone')
+            print(f'{i+1}: Phone')
         else:
-            print(f'{i}: INVALID!')
+            print(f'{i+1}: INVALID!')
